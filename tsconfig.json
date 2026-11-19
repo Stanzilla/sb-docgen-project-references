@@ -1,0 +1,12 @@
+{
+  "include": ["src/**/*", ".storybook/**/*"],
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "target": "es2022",
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "references": [{ "path": "./tsconfig.src.json" }]
+}

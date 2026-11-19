@@ -1,0 +1,20 @@
+{
+  "name": "sb-docgen-project-references",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build-storybook": "storybook build -o storybook-static",
+    "storybook": "storybook dev -p 6006"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "11.0.0-beta.3",
+    "@types/react": "19.2.2",
+    "storybook": "11.0.0-beta.3",
+    "typescript": "6.0.2",
+    "vite": "7.1.12"
+  }
+}
